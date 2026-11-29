@@ -140,3 +140,10 @@ details[open] summary { margin-bottom: 8px; }
 .subnav a { color: var(--sub); text-decoration: none; padding: 5px 10px; border-radius: 999px; }
 .subnav a:hover { color: var(--ink); }
 .subnav a[aria-current="page"] { background: var(--card); color: var(--grape-ink); }
+
+/* Policy tables (v11) */
+.table-wrap { overflow-x: auto; }
+.doc table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.doc th, .doc td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+.doc th { font-weight: 700; }
+.doc h3 { margin: 8px 0 0; }
