@@ -17,3 +17,12 @@ Custom domain: corpuscallosum.studio (set by the CNAME file).
 - Apple Team ID filled in (976GTMMFA5). Android: EAS upload-key fingerprint filled in. Add Google Play's app-signing fingerprint (Play Console → App integrity) once the app is on Google Play.
 - /1/CODE also opens a laugh (a typed 1 looks like a lowercase L).
 - "2 people" instead of "2 people in 1 countries".
+
+## v09 — Hello Faces launch page (Dec 19, 2026)
+- `hello-faces/index.html` is now the pre-launch landing page: hero, how it works, features, and a
+  launch-day email sign-up. Emails go to the Supabase table `launch_signups` through the
+  `join_launch_list` function (run `supabase/launch_signups.sql` once in the Supabase SQL editor).
+- Launch day: set APP_STORE_URL and PLAY_URL at the top of the page's script (same as 404.html)
+  and the sign-up form turns into download buttons.
+- Track which platform sends sign-ups by adding `?ref=` to links, e.g. `/hello-faces/?ref=tiktok`.
+- Studio home card now says "Coming soon"; the invite page no longer shows the Dec 10 date.

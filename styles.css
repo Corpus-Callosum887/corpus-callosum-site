@@ -147,3 +147,28 @@ details[open] summary { margin-bottom: 8px; }
 .doc th, .doc td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
 .doc th { font-weight: 700; }
 .doc h3 { margin: 8px 0 0; }
+
+/* Launch page (v12): Hello Faces features list and launch sign-up */
+.features { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.feature { display: grid; grid-template-columns: 44px 1fr; gap: 12px; align-items: start; background: var(--card); border: 2px solid var(--line); border-radius: 20px; padding: 18px; }
+.feature > span { font-size: 28px; line-height: 1; width: 44px; height: 44px; display: grid; place-items: center; border-radius: 14px; background: var(--chip); }
+.feature b { font-family: var(--font-display); font-size: 19px; }
+.feature p { color: var(--sub); font-size: 16px; }
+.join { background: var(--card); border: 2px solid var(--grape); border-radius: 28px; padding: 28px; }
+.join-form { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.join-form input[type="email"] { flex: 1 1 260px; min-width: 0; font: inherit; font-size: 17px; padding: 11px 16px; border-radius: 999px; border: 2px solid var(--line); background: var(--bg); color: var(--ink); }
+.join-form input[type="email"]:focus { outline: 3px solid var(--grape); outline-offset: 2px; border-color: var(--grape); }
+.join-form .btn { cursor: pointer; font-family: inherit; font-size: 16px; }
+.join-form .btn:disabled { opacity: 0.6; cursor: wait; }
+.age { flex-basis: 100%; display: flex; gap: 8px; align-items: center; font-size: 15px; color: var(--sub); }
+.age input { width: 18px; height: 18px; accent-color: var(--grape); }
+.join-msg { font-weight: 600; min-height: 1.6em; }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+@media (max-width: 720px) {
+  .features { grid-template-columns: 1fr; }
+  .join { padding: 20px; }
+  .join-form .btn { width: 100%; justify-content: center; }
+}
+
+[hidden] { display: none !important; }

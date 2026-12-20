@@ -3,8 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Hello Faces</title>
-<meta name="description" content="Find faces hiding in everyday things, catch them, and vote on the funniest.">
+<title>Hello Faces: catch the faces hiding in everyday things</title>
+<meta name="description" content="A free game for iPhone and Android. Spot faces in everyday objects, name them, vote on the funniest, and share a laugh every day.">
+<meta property="og:title" content="Hello Faces">
+<meta property="og:description" content="The world is full of faces. Catch them, name them, and share a laugh every day. Free on iPhone and Android.">
+<meta property="og:image" content="https://corpuscallosum.studio/assets/hf-icon.png">
+<meta property="og:url" content="https://corpuscallosum.studio/hello-faces/">
+<meta name="twitter:card" content="summary">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="icon" type="image/png" href="../assets/hf-favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;600;700&display=swap">
@@ -17,36 +22,113 @@
 </div></header>
 <div class="child-bar"><div class="wrap"><a class="child-brand" href="index.html"><img src="../assets/hf-icon.png" alt="" width="28" height="28"><span>Hello Faces</span><small>a Corpus Callosum game</small></a><nav class="subnav" aria-label="Hello Faces"><a href="index.html" aria-current="page">Overview</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="delete-account.html">Delete account</a></nav></div></div>
 <main><div class="wrap"><div class="stack-lg">
+
+<!-- 1. Hero -->
 <div class="hf-hero">
-<img src="../assets/hf-icon.png" alt="Hello Faces app icon" width="132" height="132">
+<img src="../assets/hf-icon.png" alt="Gary, a wall outlet with a shocked face" width="132" height="132">
 <div class="stack">
-<span class="pill">Coming to the App Store and Google Play</span>
-<h1>Hello Faces</h1>
-<p class="lead">The world is full of faces. A surprised outlet. A grumpy teapot. A closet that looks sad about something. Catch them, name them, and see which one makes everyone laugh.</p>
+<span class="pill" id="badge">Coming soon to iPhone and Android</span>
+<h1>The world is full of faces. 👀</h1>
+<p class="lead">Hello Faces is a free game about catching the faces hiding in everyday things: the shocked wall outlet, the grumpy mailbox, the smug coffee lid.</p>
+<div class="links"><a class="btn solid" href="#join" id="hero-cta">Get launch news</a></div>
 </div>
 </div>
+
+<!-- 2. How it works -->
+<section class="stack" aria-labelledby="how">
+<h2 id="how">How it works</h2>
 <div class="verbs">
-<div class="verb"><b>Catch</b><p>Spot a face in an ordinary object, snap it, give it a name and a mood.</p></div>
-<div class="verb"><b>Judge</b><p>Two faces, one tap: pick the funnier one. Every vote moves the rankings.</p></div>
-<div class="verb"><b>Collect</b><p>Fill your album with favorites, complete mood sets, and climb from Bronze to Legendary.</p></div>
+<div class="verb"><b>🔌 Spot it</b><p>That outlet looks shocked. That bell pepper looks worried. You've seen them your whole life.</p></div>
+<div class="verb"><b>📸 Catch it</b><p>Snap it, give it a name, and write it a caption.</p></div>
+<div class="verb"><b>😂 Share the laugh</b><p>Send it to a friend who needs it today, and watch it travel the world.</p></div>
 </div>
-<section class="stack" aria-labelledby="moods">
-<h2 id="moods">Eight moods</h2>
-<p>Every face belongs to one mood: joy, rage, shock, sorrow, mischief, love, smug or worry.</p>
-<div class="moods" role="img" aria-label="The eight mood emoji"><span>😄</span><span>😠</span><span>😮</span><span>😢</span><span>😜</span><span>🥰</span><span>😏</span><span>😟</span></div>
 </section>
-<section class="stack" aria-labelledby="fair">
-<h2 id="fair">Free, and fair</h2>
-<p>Hello Faces is free to play. Nobody can buy votes, rank or an advantage. Every catch is reviewed before other players see it, and anyone can report a face that shouldn't be there.</p>
+
+<!-- 3. What's inside -->
+<section class="stack" aria-labelledby="inside">
+<h2 id="inside">What's inside</h2>
+<div class="features">
+<div class="feature"><span aria-hidden="true">✨</span><div><b>Judge</b><p>Two faces, one vote. Which is funnier? Every tap is a tiny burst of joy.</p></div></div>
+<div class="feature"><span aria-hidden="true">🍳</span><div><b>Daily Hunt</b><p>A new theme every day of the year. Today: find a surprised face in your kitchen.</p></div></div>
+<div class="feature"><span aria-hidden="true">📒</span><div><b>Your album</b><p>Collect faces in eight moods, from joy to mischief, and fill every page.</p></div></div>
+<div class="feature"><span aria-hidden="true">🌍</span><div><b>Pass the Laugh</b><p>Send a face to up to three friends, and watch its trail spread across the world map.</p></div></div>
+<div class="feature"><span aria-hidden="true">🤝</span><div><b>Face Squads</b><p>Team up with up to six friends on a weekly mission.</p></div></div>
+</div>
+<p class="note">🛡️ Made for everyone, kids included. Every catch is reviewed before other players see it, there's no chat, and locations show only as a general region, never your street.</p>
 </section>
+
+<!-- 4. Sign-up (switches to store buttons once the links are set below) -->
+<section class="stack join" id="join" aria-labelledby="join-h">
+<h2 id="join-h">Be first to say hello. 👋</h2>
+<div id="join-form-wrap" class="stack">
+<p>We'll send one email on launch day. That's it.</p>
+<form id="join-form" class="join-form" novalidate>
+<label class="sr-only" for="email">Your email</label>
+<input id="email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="Your email" required maxlength="254">
+<button class="btn solid" type="submit" id="join-btn">Tell me when it's live</button>
+<label class="age"><input type="checkbox" id="age" required> I'm 13 or older</label>
+<input type="text" name="website" id="website" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+</form>
+<p id="join-msg" class="join-msg" role="status" aria-live="polite"></p>
+</div>
+<div id="stores" class="links" hidden></div>
+</section>
+
+<!-- Help -->
 <section class="stack" aria-labelledby="help">
 <h2 id="help">Help and privacy</h2>
-<div class="links"><a class="btn solid" href="support.html">Support</a><a class="btn" href="privacy.html">Privacy policy</a><a class="btn" href="delete-account.html">Delete your account</a></div>
+<div class="links"><a class="btn" href="support.html">Support</a><a class="btn" href="privacy.html">Privacy policy</a><a class="btn" href="delete-account.html">Delete your account</a></div>
 </section>
+
 </div></div></main>
 <footer class="site-foot"><div class="wrap">
-<span>&copy; 2026 Corpus Callosum LLC &middot; Washington, USA &middot; Hello Faces is a game by Corpus Callosum LLC</span>
+<span>&copy; 2026 Corpus Callosum LLC &middot; Washington, USA &middot; Hello Faces is a game by Corpus Callosum LLC, a small independent studio</span>
 <nav aria-label="Footer"><a href="../hello-faces/privacy.html">Privacy</a><a href="../hello-faces/terms.html">Terms</a><a href="../hello-faces/support.html">Support</a><a href="../hello-faces/delete-account.html">Delete account</a></nav>
 </div></footer>
+<script>
+// ---- Launch day: paste the two store links here, and the sign-up form turns into download buttons. ----
+const APP_STORE_URL = '';   // e.g. https://apps.apple.com/app/id0000000000
+const PLAY_URL = '';        // e.g. https://play.google.com/store/apps/details?id=com.jamespayne.hellofaces
+const SUPABASE_URL = 'https://xkjtdfdkdolmhqmrrotc.supabase.co';
+const SUPABASE_KEY = 'sb_publishable__F44T0-upC234my4rxIsog_qoSmB3po'; // the public key the app already uses
+
+if (APP_STORE_URL || PLAY_URL) {
+  const s = document.getElementById('stores');
+  if (APP_STORE_URL) s.insertAdjacentHTML('beforeend', `<a class="btn solid" href="${APP_STORE_URL}"> App Store</a>`);
+  if (PLAY_URL) s.insertAdjacentHTML('beforeend', `<a class="btn solid" href="${PLAY_URL}">▶ Google Play</a>`);
+  s.hidden = false;
+  document.getElementById('join-form-wrap').hidden = true;
+  document.getElementById('join-h').textContent = 'Say hello. 👋';
+  document.getElementById('badge').textContent = 'Free on iPhone and Android';
+  const cta = document.getElementById('hero-cta');
+  cta.textContent = 'Download free';
+}
+
+const form = document.getElementById('join-form');
+const msg = document.getElementById('join-msg');
+const btn = document.getElementById('join-btn');
+form.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  if (document.getElementById('website').value) return; // bots fill the hidden field
+  const email = document.getElementById('email').value.trim();
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { msg.textContent = 'That email doesn’t look quite right. Try again?'; return; }
+  if (!document.getElementById('age').checked) { msg.textContent = 'Please confirm you’re 13 or older. Younger fans, ask a grown-up to sign up for you!'; return; }
+  btn.disabled = true; msg.textContent = 'Adding you…';
+  const src = new URLSearchParams(location.search).get('ref') || document.referrer.replace(/^https?:\/\/([^/]+).*$/, '$1') || 'direct';
+  try {
+    const r = await fetch(`${SUPABASE_URL}/rest/v1/rpc/join_launch_list`, {
+      method: 'POST',
+      headers: { apikey: SUPABASE_KEY, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ p_email: email, p_source: src.slice(0, 40) }),
+    });
+    if (!r.ok) throw new Error(String(r.status));
+    form.hidden = true;
+    msg.textContent = 'You’re on the list. 🎉 Until then, keep an eye on your kitchen. 👀';
+  } catch (err) {
+    btn.disabled = false;
+    msg.textContent = 'Something went wrong on our end. Please try again in a minute.';
+  }
+});
+</script>
 </body>
 </html>
