@@ -175,3 +175,10 @@ details[open] summary { margin-bottom: 8px; }
 
 /* v10: print cleanly (no header/nav chrome, black text) */
 @media print { .site-head, .child-bar, .subnav, .site-foot nav, .links, #stores { display: none !important; } body { background: #fff; color: #000; font-size: 12pt; } a { color: #000; } }
+
+/* Official store badges (v12). Artwork is used unaltered, per Apple and Google guidelines. */
+.store-badges { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.store-badge { display: inline-block; line-height: 0; border-radius: 10px; }
+.store-badge img, .hf-hero .store-badge img { height: 48px; width: auto; display: block; border-radius: 0; box-shadow: none; }
+.store-badge:hover img { opacity: 0.85; }
+.store-badge:focus-visible { outline: 3px solid var(--grape); outline-offset: 3px; }

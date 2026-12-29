@@ -27,6 +27,9 @@ Custom domain: corpuscallosum.studio (set by the CNAME file).
 - Track which platform sends sign-ups by adding `?ref=` to links, e.g. `/hello-faces/?ref=tiktok`.
 - Studio home card now says "Coming soon"; the invite page no longer shows the Dec 10 date.
 
+## v12
+- Official App Store and Google Play badges replace the purple store buttons (assets/badges/). Unaltered artwork, equal 48px height, open in a new tab.
+
 ## v11
 - All App Store and Google Play buttons open in a new tab (target="_blank" rel="noopener").
 
