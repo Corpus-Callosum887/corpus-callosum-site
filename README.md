@@ -29,6 +29,7 @@ Custom domain: corpuscallosum.studio (set by the CNAME file).
 
 ## v12
 - Official App Store and Google Play badges replace the purple store buttons (assets/badges/). Unaltered artwork, equal 48px height, open in a new tab.
+- Badge size set inline (immune to cached CSS); stylesheet links cache-busted with ?v=12 on every page.
 
 ## v11
 - All App Store and Google Play buttons open in a new tab (target="_blank" rel="noopener").

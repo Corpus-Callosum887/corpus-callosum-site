@@ -10,7 +10,7 @@
 <meta property="og:description" content="A friend sent you something from Hello Faces 😂">
 <meta property="og:image" content="https://corpuscallosum.studio/assets/hf-icon.png">
 <link rel="icon" type="image/png" href="/assets/hf-favicon.png">
-<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/styles.css?v=12">
 <style>
 /* Invite pages (v07): corpuscallosum.studio/l/CODE (a laugh) and /s/CODE (a squad invite).
    GitHub Pages serves this page for any address it doesn't know, so it reads the address and fills itself in. */
@@ -82,9 +82,9 @@ async function rpc(fn, args) {
 
 function stores() {
   const btns = [];
-  if (APP_STORE_URL) btns.push(`<a class="store-badge" href="${APP_STORE_URL}" target="_blank" rel="noopener"><img src="/assets/badges/app-store-badge.svg" alt="Download on the App Store" height="48"></a>`);
-  if (PLAY_URL) btns.push(`<a class="store-badge" href="${PLAY_URL}" target="_blank" rel="noopener"><img src="/assets/badges/google-play-badge.svg" alt="Get it on Google Play" height="48"></a>`);
-  return btns.length ? `<div class="store-badges">${btns.join('')}</div>` : `<p class="muted">${esc(t('soon'))}</p>`;
+  if (APP_STORE_URL) btns.push(`<a class="store-badge" href="${APP_STORE_URL}" target="_blank" rel="noopener"><img src="/assets/badges/app-store-badge.svg" alt="Download on the App Store" width="144" height="48" style="height:48px;width:auto;max-width:none;display:block;border-radius:0;box-shadow:none"></a>`);
+  if (PLAY_URL) btns.push(`<a class="store-badge" href="${PLAY_URL}" target="_blank" rel="noopener"><img src="/assets/badges/google-play-badge.svg" alt="Get it on Google Play" width="162" height="48" style="height:48px;width:auto;max-width:none;display:block;border-radius:0;box-shadow:none"></a>`);
+  return btns.length ? `<div class="store-badges" style="display:flex;flex-wrap:wrap;align-items:center;gap:12px">${btns.join('')}</div>` : `<p class="muted">${esc(t('soon'))}</p>`;
 }
 
 function steps(kind, code) {
