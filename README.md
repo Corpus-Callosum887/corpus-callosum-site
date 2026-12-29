@@ -26,3 +26,11 @@ Custom domain: corpuscallosum.studio (set by the CNAME file).
   and the sign-up form turns into download buttons.
 - Track which platform sends sign-ups by adding `?ref=` to links, e.g. `/hello-faces/?ref=tiktok`.
 - Studio home card now says "Coming soon"; the invite page no longer shows the Dec 10 date.
+
+## v10 — live site, system fonts, home page restored (Dec 28, 2026)
+- Home page (`/index.html`) restored: v09 had accidentally copied the Hello Faces page over it, so its
+  relative links (privacy.html, support.html…) pointed at pages that don't exist at the top level.
+- Fonts: Bricolage Grotesque + Figtree replaced by the system font stack (SF Pro on iPhone/Mac, Roboto on
+  Android, Segoe UI on Windows): the same fonts the app uses, nothing to download, prints cleanly.
+- Hello Faces is live: store buttons on the home card, the Hello Faces page and the invite page (404.html);
+  the launch-news sign-up form and its Supabase call are removed. Print styles added.

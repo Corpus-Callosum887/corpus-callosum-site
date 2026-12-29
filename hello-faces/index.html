@@ -12,7 +12,6 @@
 <meta name="twitter:card" content="summary">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="icon" type="image/png" href="../assets/hf-favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
@@ -27,10 +26,10 @@
 <div class="hf-hero">
 <img src="../assets/hf-icon.png" alt="Gary, a wall outlet with a shocked face" width="132" height="132">
 <div class="stack">
-<span class="pill" id="badge">Coming soon to iPhone and Android</span>
+<span class="pill" id="badge">Free on iPhone and Android</span>
 <h1>The world is full of faces. 👀</h1>
 <p class="lead">Hello Faces is a free game about catching the faces hiding in everyday things: the shocked wall outlet, the grumpy mailbox, the smug coffee lid.</p>
-<div class="links"><a class="btn solid" href="#join" id="hero-cta">Get launch news</a></div>
+<div class="links"><a class="btn solid" href="https://apps.apple.com/app/id6822049605">App Store</a><a class="btn solid" href="https://play.google.com/store/apps/details?id=com.jamespayne.hellofaces">▶ Google Play</a></div>
 </div>
 </div>
 
@@ -57,21 +56,11 @@
 <p class="note">🛡️ Made for everyone, kids included. Every catch is reviewed before other players see it, there's no chat, and locations show only as a general region, never your street.</p>
 </section>
 
-<!-- 4. Sign-up (switches to store buttons once the links are set below) -->
+<!-- 4. Download -->
 <section class="stack join" id="join" aria-labelledby="join-h">
-<h2 id="join-h">Be first to say hello. 👋</h2>
-<div id="join-form-wrap" class="stack">
-<p>We'll send one email on launch day. That's it.</p>
-<form id="join-form" class="join-form" novalidate>
-<label class="sr-only" for="email">Your email</label>
-<input id="email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="Your email" required maxlength="254">
-<button class="btn solid" type="submit" id="join-btn">Tell me when it's live</button>
-<label class="age"><input type="checkbox" id="age" required> I'm 13 or older</label>
-<input type="text" name="website" id="website" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
-</form>
-<p id="join-msg" class="join-msg" role="status" aria-live="polite"></p>
-</div>
-<div id="stores" class="links" hidden></div>
+<h2 id="join-h">Say hello. 👋</h2>
+<p>Hello Faces is free on iPhone and Android.</p>
+<div id="stores" class="links"><a class="btn solid" href="https://apps.apple.com/app/id6822049605">App Store</a><a class="btn solid" href="https://play.google.com/store/apps/details?id=com.jamespayne.hellofaces">▶ Google Play</a></div>
 </section>
 
 <!-- Help -->
@@ -85,50 +74,5 @@
 <span>&copy; 2026 Corpus Callosum LLC &middot; Washington, USA &middot; Hello Faces is a game by Corpus Callosum LLC, a small independent studio</span>
 <nav aria-label="Footer"><a href="../hello-faces/privacy.html">Privacy</a><a href="../hello-faces/terms.html">Terms</a><a href="../hello-faces/support.html">Support</a><a href="../hello-faces/delete-account.html">Delete account</a></nav>
 </div></footer>
-<script>
-// ---- Launch day: paste the two store links here, and the sign-up form turns into download buttons. ----
-const APP_STORE_URL = '';   // e.g. https://apps.apple.com/app/id0000000000
-const PLAY_URL = '';        // e.g. https://play.google.com/store/apps/details?id=com.jamespayne.hellofaces
-const SUPABASE_URL = 'https://xkjtdfdkdolmhqmrrotc.supabase.co';
-const SUPABASE_KEY = 'sb_publishable__F44T0-upC234my4rxIsog_qoSmB3po'; // the public key the app already uses
-
-if (APP_STORE_URL || PLAY_URL) {
-  const s = document.getElementById('stores');
-  if (APP_STORE_URL) s.insertAdjacentHTML('beforeend', `<a class="btn solid" href="${APP_STORE_URL}"> App Store</a>`);
-  if (PLAY_URL) s.insertAdjacentHTML('beforeend', `<a class="btn solid" href="${PLAY_URL}">▶ Google Play</a>`);
-  s.hidden = false;
-  document.getElementById('join-form-wrap').hidden = true;
-  document.getElementById('join-h').textContent = 'Say hello. 👋';
-  document.getElementById('badge').textContent = 'Free on iPhone and Android';
-  const cta = document.getElementById('hero-cta');
-  cta.textContent = 'Download free';
-}
-
-const form = document.getElementById('join-form');
-const msg = document.getElementById('join-msg');
-const btn = document.getElementById('join-btn');
-form.addEventListener('submit', async (e) => {
-  e.preventDefault();
-  if (document.getElementById('website').value) return; // bots fill the hidden field
-  const email = document.getElementById('email').value.trim();
-  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { msg.textContent = 'That email doesn’t look quite right. Try again?'; return; }
-  if (!document.getElementById('age').checked) { msg.textContent = 'Please confirm you’re 13 or older. Younger fans, ask a grown-up to sign up for you!'; return; }
-  btn.disabled = true; msg.textContent = 'Adding you…';
-  const src = new URLSearchParams(location.search).get('ref') || document.referrer.replace(/^https?:\/\/([^/]+).*$/, '$1') || 'direct';
-  try {
-    const r = await fetch(`${SUPABASE_URL}/rest/v1/rpc/join_launch_list`, {
-      method: 'POST',
-      headers: { apikey: SUPABASE_KEY, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ p_email: email, p_source: src.slice(0, 40) }),
-    });
-    if (!r.ok) throw new Error(String(r.status));
-    form.hidden = true;
-    msg.textContent = 'You’re on the list. 🎉 Until then, keep an eye on your kitchen. 👀';
-  } catch (err) {
-    btn.disabled = false;
-    msg.textContent = 'Something went wrong on our end. Please try again in a minute.';
-  }
-});
-</script>
 </body>
 </html>
