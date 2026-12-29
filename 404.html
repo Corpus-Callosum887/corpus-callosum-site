@@ -82,8 +82,8 @@ async function rpc(fn, args) {
 
 function stores() {
   const btns = [];
-  if (APP_STORE_URL) btns.push(`<a class="btn solid" href="${APP_STORE_URL}"> App Store</a>`);
-  if (PLAY_URL) btns.push(`<a class="btn solid" href="${PLAY_URL}">▶ Google Play</a>`);
+  if (APP_STORE_URL) btns.push(`<a class="btn solid" href="${APP_STORE_URL}" target="_blank" rel="noopener"> App Store</a>`);
+  if (PLAY_URL) btns.push(`<a class="btn solid" href="${PLAY_URL}" target="_blank" rel="noopener">▶ Google Play</a>`);
   return btns.length ? `<div class="row">${btns.join('')}</div>` : `<p class="muted">${esc(t('soon'))}</p>`;
 }
 
